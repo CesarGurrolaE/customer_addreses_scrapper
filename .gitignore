@@ -1,0 +1,4 @@
+*.ndjson
+/addresses_json
+*.csv
+*.txt
